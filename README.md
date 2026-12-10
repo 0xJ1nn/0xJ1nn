@@ -1,6 +1,6 @@
 <a href="https://0xj1nn.github.io/"><img src="assets/banner.jpg" alt="Jinit (0xJ1nn): I build apps alone and ship them" width="100%"></a>
 
-Hi, I'm **Jinit**. I design, build and ship apps on my own: KliKey and FlashChat live on the App Store and Google Play, a modular emulator and a trading workstation in the works, and the Python libraries I needed along the way. Design, code, backend, store listings and support are all me.
+Hi, I'm **Jinit**. I design, build and ship apps on my own: KliKey and FlashChat live on the App Store and Google Play, a modular emulator and an AI trading harness in the works, and the Python libraries I needed along the way. Design, code, backend, store listings and support are all me.
 
 **[0xj1nn.github.io](https://0xj1nn.github.io/)** &nbsp;·&nbsp; [Sponsor my work](https://github.com/sponsors/0xJ1nn)
 
@@ -45,7 +45,7 @@ Hi, I'm **Jinit**. I design, build and ship apps on my own: KliKey and FlashChat
 <a href="https://github.com/0xJ1nn/ezchain"><img src="assets/ezchain.jpg" alt="ezCHAIN and the chains it supports"></a>
 
 ### ezCHAIN · in progress
-**Your keys. Your strategies.** A self-hostable, multi-chain trading workstation with an append-only ledger, backtests and a plugin SDK for your own strategies. Paper trading only while it's being built. AGPL-3.0.
+**Your keys. Your strategies.** An AI trading harness, made to make the trading you already do even easier: live market data across the major chains, an append-only ledger, backtests and a plugin SDK for your own strategies, all self-hosted. Paper trading only while it's being built. AGPL-3.0.
 
 [GitHub](https://github.com/0xJ1nn/ezchain)
 
