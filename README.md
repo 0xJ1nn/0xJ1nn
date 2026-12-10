@@ -1,6 +1,6 @@
 <a href="https://0xj1nn.github.io/"><img src="assets/banner.jpg" alt="Jinit (0xJ1nn): I build apps alone and ship them" width="100%"></a>
 
-Hi, I'm **Jinit**. I design, build and ship apps on my own: two live on the App Store and Google Play, a modular emulator and a trading workstation in the works, and the Python libraries I needed along the way. Design, code, backend, store listings and support are all me.
+Hi, I'm **Jinit**. I design, build and ship apps on my own: KliKey and FlashChat live on the App Store and Google Play, a modular emulator and a trading workstation in the works, and the Python libraries I needed along the way. Design, code, backend, store listings and support are all me.
 
 **[0xj1nn.github.io](https://0xj1nn.github.io/)** &nbsp;·&nbsp; [Sponsor my work](https://github.com/sponsors/0xJ1nn)
 
@@ -23,7 +23,7 @@ Hi, I'm **Jinit**. I design, build and ship apps on my own: two live on the App 
 <a href="https://0xj1nn.github.io/klikey-site/"><img src="assets/klikey.gif" alt="KliKey's Build your own screen rolling random keyboards with Surprise"></a>
 
 ### KliKey
-**There's someone in your spacebar.** A keyboard for iOS and Android with Tok, a small robot who winces when you hit delete. Build your own from nine parts or hit Surprise for a random one, turn typing into music, type in 73 languages. It collects no data.
+**Build your own keyboard. Or let it surprise you.** A keyboard for iOS and Android: pick the keys, scene, colour, legends, spacebar, press, trail, voice and Tok, or hit Surprise me for a whole new keyboard in one tap. A growing collection of themes, with new ones added all the time, music voices and no data collected.
 
 [App Store](https://apps.apple.com/us/app/klikey-themes-sound-haptics/id6830247346) · [Google Play](https://play.google.com/store/apps/details?id=com.jinultimate.klikey) · [Website](https://0xj1nn.github.io/klikey-site/)
 
