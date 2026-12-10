@@ -1,6 +1,6 @@
 ### Building too many things at once, badly, in public.
 
-| | | |
+| Project | What it is | Links |
 |:--|:--|:--|
 | **ezCORE** | emulator frontend, GPL-3.0 | [GitHub](https://github.com/0xJ1nn/ezcore) |
 | **KliKey** | iOS & Android keyboard | [App Store](https://apps.apple.com/us/app/klikey-themes-sound-haptics/id6830247346) · [Google Play](https://play.google.com/store/apps/details?id=com.jinultimate.klikey) |
