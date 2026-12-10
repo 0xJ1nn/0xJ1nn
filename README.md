@@ -1,5 +1,3 @@
-### Building too many things at once, badly, in public.
-
 [![EZCORE](https://img.shields.io/badge/EZCORE-EMULATOR-3B82F6?style=flat-square&labelColor=0D1117)](https://github.com/0xJ1nn/ezcore)
 [![KLIKEY](https://img.shields.io/badge/KLIKEY-KEYBOARD-A855F7?style=flat-square&labelColor=0D1117)](https://apps.apple.com/us/app/klikey-themes-sound-haptics/id6830247346)
 [![FLASHCHAT](https://img.shields.io/badge/FLASHCHAT-CHAT-22C55E?style=flat-square&labelColor=0D1117)](https://play.google.com/store/apps/details?id=com.jinultimate.flashchat)
