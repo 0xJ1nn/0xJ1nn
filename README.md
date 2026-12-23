@@ -1,10 +1,20 @@
 <a href="https://0xj1nn.github.io/"><img src="assets/banner.jpg" alt="Jinit (0xJ1nn): I build apps alone and ship them" width="100%"></a>
 
-Hi, I'm **Jinit**. I design, build and ship apps on my own: KliKey and FlashChat live on the App Store and Google Play, a modular emulator and an AI trading harness in the works, and the Python libraries I needed along the way. Design, code, backend, store listings and support are all me.
+## ezCODE · flagship · in progress
 
-**[0xj1nn.github.io](https://0xj1nn.github.io/)** &nbsp;·&nbsp; [Sponsor my work](https://github.com/sponsors/0xJ1nn)
+<a href="https://get-ezcode.pages.dev"><img src="https://raw.githubusercontent.com/0xJ1nn/ezcode/main/site/assets/og.jpg" alt="ezCODE: Speed to do more. The fast, lightweight coding CLI that's packed with features." width="100%"></a>
 
-## What I'm building
+**An open-source coding CLI, written in Rust.** Ask for a change in your terminal, watch each step, and decide what it may run.
+
+- **Packed with features.** Review every change file by file, rewind your files and the conversation together, steer the model while it works, and switch models mid-session.
+- **Fast.** 37 ms from launch to your first letter on the screen, and 10 MB on disk. Measured on an Apple M3 with a pre-release build and its background server already running ([method and comparison](https://get-ezcode.pages.dev/#rust)).
+- **Your API keys.** Anthropic, OpenAI, Google, Mistral, DeepSeek, OpenRouter, Amazon Bedrock or any OpenAI-compatible server. Local models run through Ollama and LM Studio.
+- **Tabs.** Run several sessions at once, each in its own tab. A tab shows whether its session is working, needs you or is done.
+- **Background server.** Quit during a task and choose to keep it running. A server on your computer finishes the turn, and the result is there when you open `ez` again.
+
+There is no release yet. v0.1 comes first, and a crew that splits big jobs between named members is planned for v0.2. To hear when v0.1 is out, open **Watch** on the repo and choose **Custom**, then **Releases**. MIT licensed.
+
+[Website](https://get-ezcode.pages.dev) · [GitHub](https://github.com/0xJ1nn/ezcode) · [Docs](https://get-ezcode.pages.dev/docs/) · [Roadmap](https://github.com/0xJ1nn/ezcode/blob/main/docs/roadmap.md)
 
 <table>
 <tr>
