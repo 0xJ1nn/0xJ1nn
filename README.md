@@ -4,15 +4,13 @@
 
 <a href="https://get-ezcode.pages.dev"><img src="https://raw.githubusercontent.com/0xJ1nn/ezcode/main/site/assets/og.jpg" alt="ezCODE: Speed to do more. The fast, lightweight coding CLI that's packed with features." width="100%"></a>
 
-**An open-source coding CLI, written in Rust.** Ask for a change in your terminal, watch each step, and decide what it may run.
+- **Fast af. Lightweight af.** 37 ms from launch to your first letter. 10 MB on disk. ([Tested on an M3](https://get-ezcode.pages.dev/#rust))
+- **Tabs, in a CLI.** Fix a bug in one, write tests in the next. They run at the same time.
+- **Fits the space like a desktop app.** Small window: chat and tabs. Make it wider and the side panels open.
+- **Quit mid-task.** Let it finish in the background and pick up the result later.
+- **Your API keys.** Anthropic, OpenAI, Google and more, or run a local model.
 
-- **Packed with features.** Review every change file by file, rewind your files and the conversation together, steer the model while it works, and switch models mid-session.
-- **Fast.** 37 ms from launch to your first letter on the screen, and 10 MB on disk. Measured on an Apple M3 with a pre-release build and its background server already running ([method and comparison](https://get-ezcode.pages.dev/#rust)).
-- **Your API keys.** Anthropic, OpenAI, Google, Mistral, DeepSeek, OpenRouter, Amazon Bedrock or any OpenAI-compatible server. Local models run through Ollama and LM Studio.
-- **Tabs.** Run several sessions at once, each in its own tab. A tab shows whether its session is working, needs you or is done.
-- **Background server.** Quit during a task and choose to keep it running. A server on your computer finishes the turn, and the result is there when you open `ez` again.
-
-There is no release yet. v0.1 comes first, and a crew that splits big jobs between named members is planned for v0.2. To hear when v0.1 is out, open **Watch** on the repo and choose **Custom**, then **Releases**. MIT licensed.
+Open-source coding CLI, built in Rust. v0.1 isn't out yet: **Watch → Custom → Releases** on the repo to catch it.
 
 [Website](https://get-ezcode.pages.dev) · [GitHub](https://github.com/0xJ1nn/ezcode) · [Docs](https://get-ezcode.pages.dev/docs/) · [Roadmap](https://github.com/0xJ1nn/ezcode/blob/main/docs/roadmap.md)
 
